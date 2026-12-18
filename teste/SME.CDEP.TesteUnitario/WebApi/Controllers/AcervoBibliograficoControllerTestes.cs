@@ -24,7 +24,7 @@ namespace SME.CDEP.TesteUnitario.Webapi.Controllers
 
             sut = mocker.CreateInstance<AcervoBibliograficoController>();
         }
-
+        
         [Fact]
         public async Task DadoAcervoBibliograficoCadastroValido_QuandoInserir_EntaoRetornaOkComId()
         {
@@ -69,8 +69,8 @@ namespace SME.CDEP.TesteUnitario.Webapi.Controllers
         public async Task DadoAcervoIdValido_QuandoObterPorId_EntaoRetornaOkComAcervoEncontrado()
         {
             // Arrange
-            var id = new Faker().Random.Long(1, 1000);
             var dtoRetorno = GerarAcervoBibliograficoDTO();
+            var id = new Faker().Random.Long(1, 1000);
 
             servicoAcervoBibliograficoMock
                 .Setup(s => s.ObterPorId(id))
